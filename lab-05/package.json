@@ -1,0 +1,16 @@
+{
+  "name": "lab-05",
+  "version": "1.0.0",
+  "description": "",
+  "main": "start-cluster.js",
+  "scripts": {
+    "start": "node start-cluster.js",
+    "server": "node time-server.js",
+    "mediator": "node mediator.js",
+    "client": "node test-client.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
